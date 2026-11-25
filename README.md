@@ -2,7 +2,7 @@
 
 # How To Make Compass App
 
-A minimalist **compass application** designed for HarmonyOS Lite Wearable devices (e.g., Watch GT series).  
+A minimalist **compass application** designed for HarmonyOS SportWatch devices (e.g., Watch GT series).  
 It uses the device sensors to calculate the **real-time heading (North angle)** and displays a clean compass needle with degree information.
 
 # Preview
@@ -20,7 +20,7 @@ It uses the device sensors to calculate the **real-time heading (North angle)** 
 # Tech Stack
 
 - **Languages:** JavaScript (HML / CSS / JS)
-- **Framework:** HarmonyOS SDK 5.0.0 (API 12) – *Lite Wearable*
+- **Framework:** HarmonyOS SDK 5.0.0 (API 12) – *SportWatch*
 - **IDE:** DevEco Studio
 - **APIs:** `@system.sensor` (Accelerometer + MagneticField, if supported)
 
